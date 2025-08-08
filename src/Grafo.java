@@ -1,9 +1,9 @@
 import java.util.*;
 
 public class Grafo {
-    private int n;  // Número de nodos
-    private List<List<Arista>> adyacencia;  // Lista de adyacencia
-    private int[] victimas;  // Almacena la cantidad de víctimas por nodo
+    private int n;
+    private List<List<Arista>> adyacencia;
+    private int[] victimas;
 
     // Constructor del grafo
     public Grafo(int n) {
@@ -22,8 +22,8 @@ public class Grafo {
 
     // Método para agregar un camino (arista) en el grafo
     public void agregarCamino(int u, int v, int d, int c) {
-        adyacencia.get(u).add(new Arista(v, d, c));  // Camino de u a v
-        victimas[v] = Math.max(victimas[v], c);  // Almacenar la cantidad máxima de víctimas en el nodo v
+        adyacencia.get(u).add(new Arista(v, d, c));
+        victimas[v] = Math.max(victimas[v], c);
     }
 
     // Obtener lista de caminos
